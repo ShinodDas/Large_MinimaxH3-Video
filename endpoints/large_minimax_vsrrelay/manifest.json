@@ -1,5 +1,5 @@
 {
-  "endpoint_id": "",
+  "endpoint_id": "sf5jd73o63blxz",
   "comfyui": {"url": "https://github.com/Comfy-Org/ComfyUI", "commit": "7eab59be245c66aeed421b7999020c748e44399a"},
   "custom_nodes": [
     {"url": "https://github.com/jtydhr88/ComfyUI-Workflow-Encrypt", "commit": "5ec45fdac73d8bd6d732af76bbe81c94413b3e36"},
